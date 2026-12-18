@@ -1,5 +1,9 @@
 # 一覧サポート for kintone（旧: 横断検索プラグイン）
 
+## [v2.0.8 のダウンロード](https://github.com/youtotto/list-support/releases/tag/v2.0.8)
+
+初回設定ガイドを追加しました。横断検索で使う項目を選ぶ手順を案内します。周りの設定を見ながら、枠で示された項目を操作できます。途中で閉じた場合も、設定画面の「設定ガイドを表示」から手順1に戻れます。
+
 kintone の一覧画面で「探す・絞り込む・数える・目立たせる」を、その場でできるようにする無料のプラグインです。
 
 横断検索プラグイン（v1.0.1）の後継です。**同じプラグイン ID** なので、横断検索プラグインを使っている環境では、読み込むと「更新」になり、これまでの検索の設定はそのまま引き継がれます。更新の前に [アップデート手順](docs/アップデート手順_2.0.5.md) をお読みください。
@@ -15,11 +19,11 @@ kintone の一覧画面で「探す・絞り込む・数える・目立たせる
 
 | ファイル | 用途 |
 |---|---|
-| `field-cross-search-2.0.5-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `field-cross-search-2.0.5-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
-| `field-cross-search-2.0.5-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
+| `field-cross-search-2.0.8-free-bundle.zip` | 説明書付きの配布用 ZIP（おすすめ）。**ZIP を解凍し、中の `field-cross-search-2.0.8-free-plugin.zip` を kintone へ読み込みます。bundle 自体は kintone に直接読み込みません** |
+| `field-cross-search-2.0.8-free-plugin.zip` | kintone に直接読み込むプラグイン（bundle の中身と同じファイル） |
 | `SHA256SUMS.txt` | 上記 ZIP の SHA-256 |
 
-1. kintone システム管理 →「プラグイン」→「読み込む」で `field-cross-search-2.0.5-free-plugin.zip` を ZIP のまま選びます。
+1. kintone システム管理 →「プラグイン」→「読み込む」で `field-cross-search-2.0.8-free-plugin.zip` を ZIP のまま選びます。
 2. 使うアプリの「アプリの設定」→「プラグイン」でプラグインを追加し、設定画面で使う機能を設定して保存します。
 3. 「アプリを更新」を押すと、一覧画面に反映されます。
 
